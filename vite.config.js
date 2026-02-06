@@ -7,4 +7,9 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+  server: {
+    allowedHosts: [
+      'devserver-main--fair-settlement.netlify.app'
+    ]
+  }
 })
